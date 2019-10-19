@@ -1,0 +1,1 @@
+* https://github.com/shotstack/oas-api-definition
